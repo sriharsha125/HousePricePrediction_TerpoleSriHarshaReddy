@@ -1,0 +1,21 @@
+# House Price Prediction – Project Summary
+
+## Objective
+
+The objective of this project was to develop a machine learning model capable of predicting house prices based on various property characteristics. The project aimed to identify the key factors that influence housing prices and evaluate the effectiveness of different regression techniques.
+
+## Dataset and Preprocessing
+
+The Housing dataset was loaded using Pandas and examined for data quality issues. Duplicate records were removed, and categorical features such as air conditioning, furnishing status, and main road access were converted into numerical values using encoding techniques. The cleaned dataset was then prepared for model training and testing.
+
+## Model Development
+
+Two regression models were implemented: Linear Regression and Random Forest Regressor. The dataset was divided into training and testing sets using an 80:20 ratio. Model performance was evaluated using Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and R² Score.
+
+## Results
+
+The Linear Regression model achieved an R² score of 0.653, while the Random Forest model achieved an R² score of 0.612. Based on these metrics, Linear Regression provided better predictive performance for this dataset. Analysis of model coefficients showed that bathrooms, air conditioning, hot water heating, preferred area, furnishing status, and parking facilities were among the most influential factors affecting house prices.
+
+## Conclusion
+
+The project successfully demonstrated how machine learning can be applied to real estate price prediction. The results indicate that property amenities and location-related features significantly impact housing prices. Such predictive models can assist buyers, sellers, and real estate businesses in making more informed pricing decisions and improving market analysis.

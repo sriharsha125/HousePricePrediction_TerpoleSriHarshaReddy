@@ -1,0 +1,10 @@
+## Task 5: Insights & Summary
+
+## Insights and Summary
+
+The housing dataset was analyzed using Linear Regression and Random Forest Regression models to predict house prices. After preprocessing and encoding categorical variables, both models were trained and evaluated. Linear Regression performed better, achieving an R² score of 0.653, while Random Forest achieved 0.612. This indicates that the Linear Regression model was able to explain approximately 65% of the variation in house prices.
+
+Feature analysis revealed that the number of bathrooms had the strongest influence on house prices, followed by air conditioning, hot water heating, preferred area, furnishing status, number of stories, basement availability, main road access, guest room availability, and parking capacity. These features significantly contributed to increasing property value.
+
+One interesting observation was that the simpler Linear Regression model outperformed the more complex Random Forest model. Based on these findings, real estate businesses should focus on highlighting premium amenities and location-related features when pricing and marketing properties, as these factors have the greatest impact on house value.
+
